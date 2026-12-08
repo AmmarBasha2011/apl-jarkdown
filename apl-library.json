@@ -1,0 +1,20 @@
+{
+  "name": "jarkdown",
+  "package": "jarkdown",
+  "version": "1.0.0",
+  "title": "مكتبة jarkdown — مكتبة jarkdown للغة APL للغة APL",
+  "description": "مكتبة jarkdown للغة APL. كلمات عربية للغة APL تلف حزمة jarkdown.",
+  "entry": "jarkdown_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "jarkdown"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "jarkdown"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-jarkdown"
+}
