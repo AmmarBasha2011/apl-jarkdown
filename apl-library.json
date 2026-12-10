@@ -3,7 +3,7 @@
  "package": "jarkdown",
  "version": "1.0.0",
  "title": "مكتبة jarkdown للغة APL",
- "description": "مكتبة jarkdown للغة APL. كلمات عربية للغة APL تلف حزمة jarkdown.",
+ "description": "تصدير مهام Jira إلى Markdown بأسماء عربية: تنزيل المرفقات وإرفاقها.",
  "entry": "jarkdown_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
